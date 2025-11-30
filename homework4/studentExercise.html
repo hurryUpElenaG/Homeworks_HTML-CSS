@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Exercise</title>
+</head>
+
+<body>
+
+    <h1>Student exercise</h1>
+    <b>Title:</b> Working with forms <br>
+    <b>Description:</b> Create a valid HTML5 document that contains a form that represents the choises available from
+    the provided
+    <a href="assets/images/studentExercise.jpg" target="_self">image</a>
+
+    <br><br><br>
+
+    <div style="border: 2px solid black; padding: 20px; width: 500px;">
+
+        <table  cellspacing="0" cellpadding="5" width="50%">
+            <tr bgcolor="lightgrey">
+                <th  colspan="2" align="left">
+                    <b>Testform</b>
+                </th>
+            </tr>
+
+            <tr>
+                <td><label for="name">Name</label></td>
+                <td><input type="text" name="name" id="name"></td>
+            </tr>
+
+            <tr>
+                <td><label for="pass">Password</label></td>
+                <td><input type="password" name="password" id="pass"></td>
+            </tr>
+
+            <tr>
+                <td><label for="gender">Gender</label></td>
+                <td>
+                    <input type="radio" name="male" id="male" value="male" />
+                    <label for="male">Male</label> <br>
+                    <input type="radio" name="female" id="female" value="female" />
+                    <label for="female">Female</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="continent">Continent</label></td>
+                <td>
+                    <select name="continent" id="continent" required>
+                        <option value="" selected disabled hidden>Please select...</option>
+                        <option value="africa">Africa</option>
+                        <option value="asia">Asia</option>
+                        <option value="europe">Europe</option>
+                        <option value="northAmerica">North America</option>
+                        <option value="southAmerica">South America</option>
+                        <option value="australia">Australia</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="meals">Meals</label></td>
+                <td>
+                    <input type="checkbox" name="meal" id="breakfast" value="breakfast">
+                    <label for="breakfast">breakfast</label> <br>
+                    <input type="checkbox" name="meal" id="lunch" value="lunch">
+                    <label for="lunch">lunch</label> <br>
+                    <input type="checkbox" name="meal" id="dinner" value="dinner">
+                    <label for="dinner">dinner</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="remark">Remark:</label< /td>
+                <td>
+                    <textarea rows="5" cols="50" id="remark" name="remark"></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td align="right">
+                    <button type="submit">Send</button>
+                    <button type="reset">Cancel</button>
+                </td>
+            </tr>
+
+        </table>
+    </div>
+
+</body>
+
+</html>
+
+
+</body>
+
+</html>

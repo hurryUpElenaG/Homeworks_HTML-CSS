@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOMEWORK #4- Elena Georgievska</title>
+</head>
+
+<body>
+    <h1>HOMEWORK #4- Elena Georgievska</h1>
+    <b>Title:</b> Working with forms <br>
+    <b>Description:</b> Create a valid HTML5 document that contains a form that represents the choises available from
+    the provided
+    <a href="assets/images/form1.png" target="_self">image</a>
+
+    <br><br>
+
+    <div style="border: 3px solid black; padding: 20px; width: 500px;">
+        <h1>Dado Tea Lunch Special</h1>
+
+        <p>Monday through Friday <br>
+            11am - 3pm <br>
+            $9.95 plus tax <br><br>
+            Includes sandwich, snack, and drink. <br>
+        </p>
+
+        <form action="" method="post">
+            <fieldset>
+                <legend>Order Information</legend>
+                <label for="name"><b>Name:</b></label> <br>
+                <input type="text" name="text" id="name" required placeholder="Enter your name" />
+
+                <br><br>
+                <input type="radio" name="order" id="here" value="here" />
+                <label for="here">Here</label>
+                <br>
+                <input type="radio" name="order" id="toGo" value="toGo" />
+                <label for="toGo">To Go</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Sandwiches</legend>
+                
+                <h3>Monday</h3> 
+                <input type="radio" name="order" id="tomatoMozzarela" value="tomatoMozzarela" />
+                <label for="tomatoMozzarela">Tomato Mozzarela</label>
+                <br>
+                <input type="radio" name="order" id="chickenSalad" value="chickenSalad" />
+                <label for="chickenSalad">Chicken Salad</label>
+                
+                <br>
+                <h3>Tuesday</h3>
+                <input type="radio" name="sandwich" id="greekSaladWrap" value="greekSaladWrap" />
+                <label for="greekSaladWrap">Greek Salad Wrap</label>
+                <br>
+                <input type="radio" name="sandwich" id="totoWrap" value="totoWrap" />
+                <label for="totoWrap">Toto Wrap</label>
+
+                <br>
+                <h3>Wednesday</h3>
+                <input type="radio" name="sandwich" id="redPepperHummus" value="redPepperHummus" />
+                <label for="redPepperHummus">Red Pepper Hummus</label>
+                <br>
+                <input type="radio" name="sandwich" id="roastedTurkey" value="roastedTurkey" />
+                <label for="roastedTurkey">Roasted Turkey</label>
+
+                <br>
+                <h3>Thursday</h3>
+                <input type="radio" name="sandwich" id="carrotGingerHummusWrap" value="carrotGingerHummusWrap" />
+                <label for="carrotGingerHummusWrap">Carrot-Ginger Hummus Wrap</label>
+                <br>
+                <input type="radio" name="sandwich" id="eggSalad" value="eggSalad" />
+                <label for="eggSalad">Egg Salad</label>
+
+                <br>
+                <h3>Friday</h3>
+                <input type="radio" name="sandwich" id="dadoWrap" value="dadoWrap" />
+                <label for="dadoWrap">Dado Wrap</label>
+                <br>
+                <input type="radio" name="sandwich" id="tunaSalad" value="tunaSalad" />
+                <label for="tunaSalad">Tuna Salad</label>
+                <br>
+                <hr>
+                <input type="checkbox" name="addidion" id="glutenFreeBread" value="glutenFreeBread">
+                <label for="glutenFreeBread">Gluten Free Bread(75c extra)</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Snack</legend>
+                
+                <h3>Snacks</h3>
+                <input type="radio" name="order" id="apple" value="apple" />
+                <label for="apple">Apple</label>
+                <br>
+                <input type="radio" name="order" id="banana" value="banana" />
+                <label for="banana">Banana</label>
+                <br>
+                <input type="radio" name="order" id="potatoChips" value="potatoChips" />
+                <label for="potatoChips">Potato Chips</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Drink</legend>
+                <br>
+                <label for="regularDrink"><b>Drinks</b></label>
+                <br>
+                <select name="regularDrink" id="regularDrink" required>
+                    <!-- <option value="" selected disabled hidden>Please select</option> -->
+                    <option value="hotBlackTeaKeemun" selected>Hot Black Tea - Keemun</option>
+                    <option value="coffee">Coffee</option>
+                    <option value="icedCoffee">Iced Coffee</option>
+                    <option value="organicPepermint">Organic Pepermint</option>
+                    <option value="hotSenchaGreenTea">Hot Sencha Green Tea</option>
+                    <option value="icedSenchaGreenTea">Iced Sencha Green Tea</option>
+                    <option value="hotBlackTeaKeemun">Iced Black Tea - Keemun</option>
+                </select>
+                <hr>
+                <input type="checkbox" name="addidion" id="largeDrink" value="largeDrink">
+                <label for="largeDrink">Large drink(75c extra)</label>
+            </fieldset>
+
+            <br>
+            <button type="submit">Place Order</button>
+
+        </form>
+    </div>
+
+</body>
+
+</html>
