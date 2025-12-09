@@ -16,53 +16,56 @@
     <a href="assets/images/studentExercise.jpg" target="_self">image</a>
 
     <br><br><br>
+    <form action="" method="post">
+        <header class="headerAndFooter" align="left">
+            <b>Testform</b>
+        </header>
 
-    <header class="headerAndFooter" align="left">
-        <b>Testform</b>
-    </header>
+        <main>
 
-    <main>
-        <label for="name">Name</label>
-        <input type="text" name="name" id="name"> <br> <br>
+            <br>
+            <label for="name">Name</label>
+            <input type="text" name="name" id="name"> <br> <br>
 
-        <label for="pass">Password </label></td>
-        <input type="password" name="password" id="pass"> <br><br>
+            <label for="pass">Password </label></td>
+            <input type="password" name="password" id="pass"> <br><br>
 
-        <label for="gender">Gender</label>
-        <input type="radio" name="male" id="male" value="male" />
-        <label for="male">Male</label> <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-        <input type="radio" name="female" id="female" value="female" />
-        <label for="female">Female</label> <br><br>
+            <h3>Gender</h3> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="radio" name="gender" id="male" value="male" />
+            <label for="male">Male</label> <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="radio" name="gender" id="female" value="female" />
+            <label for="female">Female</label> <br><br>
 
-        <label for="continent">Continent</label>
-        <select name="continent" id="continent" required>
-            <option value="" selected disabled hidden>Please select...</option>
-            <option value="africa">Africa</option>
-            <option value="asia">Asia</option>
-            <option value="europe">Europe</option>
-            <option value="northAmerica">North America</option>
-            <option value="southAmerica">South America</option>
-            <option value="australia">Australia</option>
-        </select> <br><br>
+            <label for="continent">Continent</label>
+            <select name="continent" id="continent" required>
+                <option value="" selected disabled hidden>Please select...</option>
+                <option value="africa">Africa</option>
+                <option value="asia">Asia</option>
+                <option value="europe">Europe</option>
+                <option value="northAmerica">North America</option>
+                <option value="southAmerica">South America</option>
+                <option value="australia">Australia</option>
+            </select> <br><br>
 
-        <label for="meals">Meals</label>
-        <input type="checkbox" name="meal" id="breakfast" value="breakfast">
-        <label for="breakfast">breakfast</label> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-        <input type="checkbox" name="meal" id="lunch" value="lunch">
-        <label for="lunch">lunch</label> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-        <input type="checkbox" name="meal" id="dinner" value="dinner">
-        <label for="dinner">dinner</label> <br><br>
+            <h3>Meals</h3> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="checkbox" name="meal" id="breakfast" value="breakfast">
+            <label for="breakfast">breakfast</label> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="checkbox" name="meal" id="lunch" value="lunch">
+            <label for="lunch">lunch</label> <br> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="checkbox" name="meal" id="dinner" value="dinner">
+            <label for="dinner">dinner</label> <br><br>
 
-        <label for="remark">Remark:</label>
-        <textarea rows="5" cols="40" id="remark" name="remark"></textarea>
-    </main>
+            <label for="remark">Remark:</label>
+            <textarea rows="5" cols="40" id="remark" name="remark"></textarea>
+        </main>
 
-    <footer class="headerAndFooter" align="right">
-        <button type="submit">Send</button>
-        <button type="reset">Cancel</button>
-    </footer>
-
+        <footer class="headerAndFooter" align="right">
+            <button type="submit">Send</button>
+            <button type="reset">Cancel</button>
+        </footer>
+    </form>
 </body>
+
 </html>
 
 <link rel="stylesheet" type="text/css" href="style.css" />
