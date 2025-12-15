@@ -1,0 +1,75 @@
+
+.relativeBox{
+    position: relative;
+    background-color: white;
+    height: 100vh;
+}
+
+.box{
+    box-sizing: border-box;
+    padding: 5px;
+    border: 10px solid #3b312c;
+    position:absolute;
+}
+
+#box1{
+    background-color:beige;
+    width: 30%;
+    height: 32%;
+    top:0;
+    left:0;
+    border-bottom: 15px solid #3b312c; 
+}
+
+#box2{
+    background-color: darkred; 
+    width: 70%;
+    height: 70%;
+    left: 30%;
+    top: 0;
+    border-bottom: 15px solid #3b312c; 
+
+}
+
+#box3{
+    background-color:beige;
+    width: 30%;
+    height: 38%; 
+    left:0;
+    top:32%;
+    border-top: 15px solid #3b312c;
+}
+
+#box4{
+    background-color: #3da0c9;
+    width:30%;
+    height:30%; 
+    left:0;
+    top:70%; 
+}
+
+#box5{
+    background-color:beige;
+    width:65%;
+    height:30%;
+    left:30%; 
+    top:70%;
+}
+
+#box6{
+    background-color:beige;
+    width:5%;
+    height:15%; 
+    top:70%;
+    left:95%;
+    border-bottom: 15px solid #3b312c;
+}
+
+#box7{
+    background-color:yellow;
+    width: 5%;
+    height:15%; 
+    left:95%;
+    top:85%;
+    border-top: 15px solid #3b312c; 
+}
